@@ -1,0 +1,5 @@
+disk.xsm
+*.img
+*.o
+*.out
+xsm/
